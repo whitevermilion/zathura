@@ -1,0 +1,7 @@
+unmap n
+unmap e
+unmap i
+
+map n scroll down
+map e scroll up
+map i scroll right
