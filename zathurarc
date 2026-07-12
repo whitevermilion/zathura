@@ -5,3 +5,7 @@ unmap i
 map n scroll down
 map e scroll up
 map i scroll right
+
+unmap k
+map k search next
+map K search previous
