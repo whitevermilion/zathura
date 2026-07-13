@@ -9,3 +9,21 @@ map i scroll right
 unmap k
 map k search next
 map K search previous
+
+# Statusbar visibility
+set font "monospace 16"
+set statusbar-h-padding 16
+set statusbar-v-padding 8
+set statusbar-basename true
+
+# Catppuccin-Frappe colors
+set default-bg "#303446"
+set default-fg "#c6d0f5"
+set statusbar-bg "#414559"
+set statusbar-fg "#a6d189"
+set inputbar-bg "#414559"
+set inputbar-fg "#c6d0f5"
+set notification-bg "#414559"
+set notification-fg "#c6d0f5"
+set highlight-color "rgba(229, 200, 144, 0.5)"
+set highlight-active-color "#8CAAEE"
