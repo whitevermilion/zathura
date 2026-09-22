@@ -27,3 +27,9 @@ set notification-bg "#414559"
 set notification-fg "#c6d0f5"
 set highlight-color "rgba(229, 200, 144, 0.5)"
 set highlight-active-color "#8CAAEE"
+
+# Eye-friendly bean-paste green recolor mode (toggle with Ctrl+r)
+set recolor-lightcolor "#C7EDCC"
+set recolor-darkcolor "#2F3A32"
+set recolor-keephue true
+set recolor-reverse-video true
